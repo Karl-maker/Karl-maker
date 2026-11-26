@@ -6,7 +6,7 @@ I'm a **software engineer and technical builder** Swedish born to Jamaican paren
 
 I've built games on UE5, Unity and designed my own game engine. I currently have in Apple and Google Play Stores while working on a PC title for steam.
 
-[Check out my game development jounrney](https://gamedev.karljohanbailey.com/)
+[Check out my game development journey](https://gamedev.karljohanbailey.com/)
 
 ### Writing
 
